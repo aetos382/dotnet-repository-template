@@ -1,5 +1,5 @@
 {
-  "name": "dotnet-repository-template",
+  "name": "${localWorkspaceFolderBasename}",
   "image": "mcr.microsoft.com/devcontainers/base:3-ubuntu26.04",
   "init": true,
   "features": {

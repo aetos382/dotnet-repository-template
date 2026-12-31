@@ -1,3 +1,0 @@
-# dotnet-repository-template
-
-TBD
